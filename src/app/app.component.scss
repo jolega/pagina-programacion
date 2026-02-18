@@ -1,0 +1,26 @@
+.app-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #0E1016;
+  color: #e2e8f0;
+}
+
+/* 🔥 IMPORTANTE */
+.body-area {
+  flex: 1;
+  display: flex;
+  min-height: 0; /* evita bugs raros de flex */
+}
+
+app-sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  border-right: 1px solid #1e293b;
+}
+
+.page-content {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto;
+}

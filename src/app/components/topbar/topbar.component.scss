@@ -1,0 +1,55 @@
+.topbar {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  border-bottom: 1px solid #1e293b;
+  background: #0E1016;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  background: #1e293b;
+  padding: 0.6rem 1rem;
+  border-radius: 14px;
+  width: 350px;
+  border: 1px solid transparent;
+  transition: 0.2s ease;
+}
+
+.search:hover {
+  border-color: #2BD4BD;
+}
+
+.search input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #e2e8f0;
+  flex: 1;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Fira Code", monospace;
+  font-size: 18px;
+  font-weight: 600;
+  background-color: #0b1220; /* oscuro azul */
+  padding: 14px 20px;
+}
+
+.icon {
+  color: #2BD4BD; /* turquesa */
+}
+
+.brand {
+  color: #e5e7eb; /* gris claro */
+}
+
+.bracket {
+  color: #2BD4BD; /* turquesa */
+}
